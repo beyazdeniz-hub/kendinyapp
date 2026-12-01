@@ -13,8 +13,8 @@ This policy explains which personal data the app design tool ("the app") provide
 
 ## Data controller
 
-Beyaz Deniz Labs
-Address: Kocaeli / Türkiye
+Beyaz Deniz Labs  
+Address: Kocaeli / Türkiye  
 Email: selfserviceappbuilder@gmail.com
 
 ## What data do we process?

@@ -13,8 +13,8 @@ Bu metin, Beyaz Deniz Labs ("biz") tarafından sunulan uygulama tasarım aracın
 
 ## Veri sorumlusu
 
-Beyaz Deniz Labs
-Adres: Kocaeli / Türkiye
+Beyaz Deniz Labs  
+Adres: Kocaeli / Türkiye  
 E-posta: selfserviceappbuilder@gmail.com
 
 ## Hangi verileri işliyoruz?
